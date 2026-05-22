@@ -1469,7 +1469,7 @@
     font-size: 14px; color: #444; line-height: 1.55;
   }
 </style>
-<style id="pw-gate-style">html.pw-locked body{display:none!important}html.pw-locked{background:#196E5F}</style>
+<style id="pw-gate-style">html.pw-locked body{display:none!important}html.pw-locked{background:#AFAA9B}</style>
 <script>
 (function(){
   if (sessionStorage.getItem('pw-ok')==='1') return;
@@ -1477,8 +1477,8 @@
   document.addEventListener('DOMContentLoaded', function(){
     var o = document.createElement('div');
     o.id = 'pw-gate';
-    o.style.cssText = 'position:fixed;inset:0;background:#196E5F;display:flex;align-items:center;justify-content:center;z-index:2147483647;font-family:Georgia,serif;color:#F5F5F3';
-    o.innerHTML = '<form id="pw-form" style="background:#F5F5F3;color:#282828;padding:40px;border-radius:8px;text-align:center;max-width:360px;width:90%;box-shadow:0 10px 40px rgba(0,0,0,.3)"><h2 style="margin:0 0 16px;font-weight:400;font-family:Georgia,serif">Protected</h2><p style="margin:0 0 20px;font-size:14px;font-family:\'Open Sans\',sans-serif">Enter password to view this page</p><input id="pw-input" type="password" autofocus style="width:100%;padding:10px 12px;border:1px solid #AFAA9B;border-radius:4px;font-size:16px;box-sizing:border-box;margin-bottom:12px;font-family:\'Open Sans\',sans-serif"/><button type="submit" style="width:100%;padding:10px;background:#196E5F;color:#F5F5F3;border:0;border-radius:4px;font-size:15px;cursor:pointer;font-family:\'Open Sans\',sans-serif">Unlock</button><div id="pw-err" style="color:#F57D73;font-size:13px;margin-top:10px;min-height:18px;font-family:\'Open Sans\',sans-serif"></div></form>';
+    o.style.cssText = 'position:fixed;inset:0;background:#AFAA9B;display:flex;align-items:center;justify-content:center;z-index:2147483647;font-family:Georgia,serif;color:#282828';
+    o.innerHTML = '<form id="pw-form" style="background:#F5F5F3;color:#282828;padding:40px;border-radius:8px;text-align:center;max-width:360px;width:90%;box-shadow:0 10px 40px rgba(0,0,0,.3)"><h2 style="margin:0 0 16px;font-weight:400;font-family:Georgia,serif">Protected</h2><p style="margin:0 0 20px;font-size:14px;font-family:\'Open Sans\',sans-serif">Enter password to view this page</p><input id="pw-input" type="password" autofocus style="width:100%;padding:10px 12px;border:1px solid #AFAA9B;border-radius:4px;font-size:16px;box-sizing:border-box;margin-bottom:12px;font-family:\'Open Sans\',sans-serif"/><button type="submit" style="width:100%;padding:10px;background:#282828;color:#F5F5F3;border:0;border-radius:4px;font-size:15px;cursor:pointer;font-family:\'Open Sans\',sans-serif">Unlock</button><div id="pw-err" style="color:#F57D73;font-size:13px;margin-top:10px;min-height:18px;font-family:\'Open Sans\',sans-serif"></div></form>';
     document.documentElement.appendChild(o);
     document.getElementById('pw-input').focus();
     document.getElementById('pw-form').addEventListener('submit', function(e){
